@@ -500,7 +500,7 @@ recover copy (at 0x720100) over the main copy (at 0x20100).
 Because the app image is stored in flash with some kind of encryption on top of
 the LZMA compression, it's easiest to boot into a patched boot2, up to the
 point when it has loaded the app (see `tools/patch-ecos.py` and
-`flash/flash-ecos-mon.bin`), and then dump it from memory:
+`flash/flash-ecos-mon-double.bin`), and then dump it from memory:
 
 ```
 ...
